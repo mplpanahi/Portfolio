@@ -1,6 +1,6 @@
 "use client";
 
-import { Briefcase, Check, Copy, GraduationCap, Linkedin, Mail } from "lucide-react";
+import { Briefcase, Check, Copy, Github, GraduationCap, Linkedin, Mail } from "lucide-react";
 import { useState } from "react";
 import { EDUCATION, EXPERIENCE, PROFILE } from "@/data/portfolio";
 
@@ -129,7 +129,16 @@ export function ExperienceAndContact() {
               className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-5 py-3 text-sm font-semibold text-[var(--text)] transition hover:border-[var(--accent)]"
             >
               <Linkedin className="h-4 w-4 text-[var(--accent)]" />
-              Connect on LinkedIn
+              LinkedIn
+            </a>
+            <a
+              href={PROFILE.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-5 py-3 text-sm font-semibold text-[var(--text)] transition hover:border-[var(--accent)]"
+            >
+              <Github className="h-4 w-4 text-[var(--accent)]" />
+              GitHub
             </a>
           </div>
         </div>

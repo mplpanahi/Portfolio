@@ -12,6 +12,14 @@ export function Footer() {
             Live Demos
           </a>
           <a
+            href={PROFILE.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[var(--text)]"
+          >
+            GitHub
+          </a>
+          <a
             href={PROFILE.linkedin}
             target="_blank"
             rel="noopener noreferrer"

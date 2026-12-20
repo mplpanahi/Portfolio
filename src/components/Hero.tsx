@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, ExternalLink, Github, MapPin, Sparkles } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 export function Hero() {
@@ -52,8 +52,17 @@ export function Hero() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-5 py-3 text-sm font-semibold text-[var(--text)] transition hover:border-[var(--accent)]"
               >
-                LinkedIn Profile
+                LinkedIn
                 <ExternalLink className="h-4 w-4 text-[var(--text-muted)]" />
+              </a>
+              <a
+                href={PROFILE.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-5 py-3 text-sm font-semibold text-[var(--text)] transition hover:border-[var(--accent)]"
+              >
+                <Github className="h-4 w-4 text-[var(--text-muted)]" />
+                GitHub
               </a>
             </div>
 
