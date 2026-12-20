@@ -20,6 +20,10 @@ export const metadata: Metadata = {
   title: "Mohammad Panahi | React & Next.js Developer",
   description:
     "Frontend Developer specializing in React, Next.js, and TypeScript. Building SaaS dashboards, data-driven interfaces, and modern business web applications.",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
+  },
   openGraph: {
     title: "Mohammad Panahi | React & Next.js Developer",
     description:
