@@ -22,7 +22,7 @@ export const PROFILE = {
   heroDescription:
     "I'm Mohammad Panahi — a Frontend Developer with 5+ years of experience turning complex business requirements into clean, maintainable React, Next.js, and TypeScript interfaces.",
   location: "Mashhad, Iran · Open to Remote Worldwide",
-  availability: "Available for freelance & remote contracts",
+  availability: "Taking on select freelance & contract projects",
   email: "mplpanahi@gmail.com",
   linkedin: "https://www.linkedin.com/in/mohammad-panahi-829689343/",
   github: "https://github.com/mplpanahi",
